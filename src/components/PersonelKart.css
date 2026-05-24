@@ -1,0 +1,128 @@
+.personel-kart {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+}
+
+.personel-kart h3 {
+  margin: 10px 0 5px 0;
+  color: #2c3e50;
+}
+
+.pozisyon {
+  color: #7f8c8d;
+  margin: 0 0 15px 0;
+  font-size: 14px;
+}
+
+.kart-ust {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.avatar {
+  background-color: #3498db;
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.favori-btn {
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #bdc3c7;
+}
+
+.favori-btn.aktif {
+  color: #f1c40f;
+}
+
+.bilgi-satiri {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+  font-size: 13px;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.etiket {
+  color: #95a5a6;
+  font-weight: 500;
+}
+
+.kart-butonlar {
+  display: flex;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.duzenle-btn,
+.sil-btn,
+.kaydet-btn,
+.iptal-btn {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  color: white;
+}
+
+.duzenle-btn {
+  background-color: #3498db;
+}
+
+.duzenle-btn:hover {
+  background-color: #2980b9;
+}
+
+.sil-btn {
+  background-color: #e74c3c;
+}
+
+.sil-btn:hover {
+  background-color: #c0392b;
+}
+
+.kaydet-btn {
+  background-color: #27ae60;
+}
+
+.kaydet-btn:hover {
+  background-color: #229954;
+}
+
+.iptal-btn {
+  background-color: #95a5a6;
+}
+
+.iptal-btn:hover {
+  background-color: #7f8c8d;
+}
+
+.personel-kart.duzenleme input,
+.personel-kart.duzenleme select {
+  padding: 8px;
+  margin-bottom: 8px;
+  border: 1px solid #bdc3c7;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.personel-kart.duzenleme h3 {
+  margin-bottom: 10px;
+}

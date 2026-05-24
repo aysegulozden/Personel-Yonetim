@@ -1,0 +1,90 @@
+.personel-ekle {
+  margin-bottom: 25px;
+}
+
+.ac-btn {
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.ac-btn:hover {
+  background-color: #229954;
+}
+
+.ekle-form {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 600px;
+}
+
+.ekle-form h3 {
+  margin: 0 0 10px 0;
+  color: #2c3e50;
+}
+
+.form-satir {
+  display: flex;
+  gap: 10px;
+}
+
+.ekle-form input,
+.ekle-form select {
+  padding: 10px;
+  border: 1px solid #bdc3c7;
+  border-radius: 5px;
+  font-size: 14px;
+  flex: 1;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.ekle-form input:focus,
+.ekle-form select:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.form-butonlar {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.ekle-btn {
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  flex: 1;
+}
+
+.ekle-btn:hover {
+  background-color: #229954;
+}
+
+.form-butonlar .iptal-btn {
+  background-color: #95a5a6;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  flex: 1;
+}
+
+.form-butonlar .iptal-btn:hover {
+  background-color: #7f8c8d;
+}

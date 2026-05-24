@@ -1,0 +1,75 @@
+{
+  "personeller": [
+    {
+      "id": "1",
+      "ad": "Ahmet",
+      "soyad": "Yılmaz",
+      "departman": "Yazılım",
+      "pozisyon": "Frontend Developer",
+      "email": "ahmet.yilmaz@sirket.com",
+      "telefon": "0555 111 22 33",
+      "maas": 45000
+    },
+    {
+      "id": "2",
+      "ad": "Ayşe",
+      "soyad": "Demir",
+      "departman": "İnsan Kaynakları",
+      "pozisyon": "İK Uzmanı",
+      "email": "ayse.demir@sirket.com",
+      "telefon": "0555 222 33 44",
+      "maas": 38000
+    },
+    {
+      "id": "3",
+      "ad": "Mehmet",
+      "soyad": "Kaya",
+      "departman": "Pazarlama",
+      "pozisyon": "Dijital Pazarlama Uzmanı",
+      "email": "mehmet.kaya@sirket.com",
+      "telefon": "0555 333 44 55",
+      "maas": 35000
+    },
+    {
+      "id": "4",
+      "ad": "Zeynep",
+      "soyad": "Çelik",
+      "departman": "Yazılım",
+      "pozisyon": "Backend Developer",
+      "email": "zeynep.celik@sirket.com",
+      "telefon": "0555 444 55 66",
+      "maas": 48000
+    },
+    {
+      "id": "5",
+      "ad": "Emre",
+      "soyad": "Şahin",
+      "departman": "Muhasebe",
+      "pozisyon": "Muhasebe Sorumlusu",
+      "email": "emre.sahin@sirket.com",
+      "telefon": "0555 555 66 77",
+      "maas": 32000
+    },
+    {
+      "id": "6",
+      "ad": "Elif",
+      "soyad": "Arslan",
+      "departman": "Pazarlama",
+      "pozisyon": "İçerik Editörü",
+      "email": "elif.arslan@sirket.com",
+      "telefon": "0555 666 77 88",
+      "maas": 30000
+    },
+    {
+      "ad": "Cengiz",
+      "soyad": "Dalbudak",
+      "departman": "Yazılım",
+      "pozisyon": "Full Stack",
+      "email": "dalbudak14@gmail.com",
+      "telefon": "05565665656",
+      "maas": 100000,
+      "id": "RsEIytMXMHI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

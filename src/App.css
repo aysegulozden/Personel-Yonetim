@@ -1,0 +1,37 @@
+.app {
+  min-height: 100vh;
+  background-color: #ecf0f1;
+}
+
+.icerik {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.sayfa-baslik {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.sayfa-baslik h2 {
+  color: #2c3e50;
+  margin: 0;
+}
+
+.toplam {
+  background-color: #3498db;
+  color: white;
+  padding: 5px 15px;
+  border-radius: 15px;
+  font-size: 14px;
+}
+
+.yukleniyor {
+  text-align: center;
+  font-size: 18px;
+  color: #7f8c8d;
+  margin-top: 50px;
+}
